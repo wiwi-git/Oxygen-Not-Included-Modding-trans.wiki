@@ -2,7 +2,7 @@ Table of Contents
 
 - [홈](Home)
 #### **Basics**
-- [Introduction](Introduction)
+- [들어가는글](들어가는글)
   * [Prerequisites](Introduction#prerequisites)
   * [Modding Ethics](Introduction#modding-ethics)
   * [Downloads](Introduction#downloads)
