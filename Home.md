@@ -1,6 +1,6 @@
 <div align="center">
     <h1>
-        밈(Meep), 모딩(Modding), 그리고 당신
+        Meep, Modding, 그리고 당신
         <br/>
         <small>Oxygen Not Included 모딩 가이드</small>
     </h1>
