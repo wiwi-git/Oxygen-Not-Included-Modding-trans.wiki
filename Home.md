@@ -2,7 +2,7 @@
     <h1>
         Meep, Modding, 그리고 당신
         <br/>
-        <small>Oxygen Not Included 모딩 가이드</small>
+        <small>산소미포함 모딩 가이드</small>
     </h1>
 </div>
 
