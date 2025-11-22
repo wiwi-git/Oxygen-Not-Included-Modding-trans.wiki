@@ -39,9 +39,7 @@ Klei 직원들도 사람이라는 점을 이해해 주세요…!
 <a name="need-a-hand"></a>
 
 ## 도움이 필요하신가요?
-
-가장 좋은 도움과 피드백, 모더 커뮤니티의 지원을 받고 싶다면
-[Oxygen Not Included 공식 디스코드 서버](https://discord.gg/EBncbX2)에서 함께해 보세요!
+모딩 커뮤니티 멤버로부터 도움, 피드백, 지원을 받을 수 있는 가장 좋은 곳은 [The Oxygen Not Included Discord 서버](https://discord.gg/EBncbX2) 입니다!
 
 ---
 
