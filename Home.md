@@ -1,36 +1,50 @@
 <div align="center">
     <h1>
-        Meep, Modding, and You
+        밈(Meep), 모딩(Modding), 그리고 당신
         <br/>
-        <small>A Guide to Oxygen Not Included Modding</small>
+        <small>Oxygen Not Included 모딩 가이드</small>
     </h1>
 </div>
 
 <a name="preamble"></a>
-## Preamble
 
-In this guide, you will be given a quick tutorial on the basics of modding, and getting your mod up and running. As well, you can read on for in-depth explanations on the various aspects of mods of varying difficulties.
+## 서문
 
-Have a look at the sidebar for a list of all things covered in these chapters.
+이 가이드에서는 모딩의 기본을 빠르게 익히고, 모드를 설치하고 실행하는 방법을 알려줍니다.
+또한 난이도에 따른 다양한 모드 요소들에 대한 자세한 설명도 계속해서 읽어보실 수 있습니다.
+
+사이드바에서 이 챕터들이 다루는 모든 내용을 확인해보세요.
 
 <a name="first-things-first"></a>
-## First Things First
+
+## 가장 먼저
 
 <a name="first-things-first-a-disclaimer"></a>
-### A DISCLAIMER
 
-This guide ***will not*** be teaching you programming nor Harmony. You will be expected to know this ahead of time and this guide will be assuming you have at least a basic understanding of the the technologies involved. More detail is available in the [Introduction](Introduction) section.
+### 면책 조항
+
+이 가이드는 **프로그래밍이나 Harmony를 가르쳐 주지 않습니다.**
+모딩에 필요한 기술은 기본적으로 알고 있다고 가정하며, 관련 기술에 대한 최소한의 이해를 전제로 설명합니다.
+자세한 내용은 [Introduction](Introduction) 섹션에서 확인할 수 있습니다.
 
 <a name="first-things-first-disclaimer-2-electric-boogaloo"></a>
-### DISCLAIMER 2 (Electric Boogaloo)
 
-Modding in Oxygen Not Included does not use any kind of an API exposed by the game. It is done by patching the game source code As such, expect the modding to be something that changes relatively often (especially in Spaced Out that is still in development!) and understand the possibility that updates, particularly big ones, can (and often do) break mods. The staff at Klei are people too.
+### 면책 조항 2 (일렉트릭 부갈루)
+
+Oxygen Not Included 모딩은 게임에서 제공하는 API를 사용하는 방식이 **아닙니다.**
+게임의 소스 코드를 패치하는 방식으로 이루어지기 때문에, 모딩 환경은 자주 바뀔 수 있습니다.
+특히 아직 개발 중인 Spaced Out의 경우 업데이트가 크거나 잦을 때 모드가 깨질 가능성도 높습니다.
+Klei 직원들도 사람이라는 점을 이해해 주세요…!
 
 <a name="need-a-hand"></a>
-## Need a Hand?
 
-The best place to get help, feedback, and support from members of the modding community is over on [The Oxygen Not Included Discord Server](https://discord.gg/EBncbX2)!
+## 도움이 필요하신가요?
+
+가장 좋은 도움과 피드백, 모더 커뮤니티의 지원을 받고 싶다면
+[Oxygen Not Included 공식 디스코드 서버](https://discord.gg/EBncbX2)에서 함께해 보세요!
 
 ---
 
-This guide is currently being maintained by [Cairath](https://github.com/Cairath) (`Cairath#5392`) and [CynicalBusiness](https://github.com/CynicalBusiness) (`CynicalBusiness#0001`). As things are in their early stages, we are not accepting contributions at this time, but looking to open them up in the future.
+이 가이드는 현재 [Cairath](https://github.com/Cairath) (`Cairath#5392`) 와
+[CynicalBusiness](https://github.com/CynicalBusiness) (`CynicalBusiness#0001`) 이 유지관리하고 있습니다.
+아직 초기 단계라 기여는 받고 있지 않지만, 앞으로는 기여를 열어둘 계획입니다.
