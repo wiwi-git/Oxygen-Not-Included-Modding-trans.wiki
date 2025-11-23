@@ -18,7 +18,7 @@ Table of Contents
   * [Local Install](Publishing#local-install)
   * [Publishing to Steam using the Mod Uploader](Publishing#publishing-to-steam-using-the-mod-uploader)
 #### **Assets**
-- [애니메이션](Animations)
+- [애니메이션](애니메이션)
   * [필요한 도구](Animations#tools-you-will-need)
   * [Klei 애니메이션 파일](Animations#klei-animation-files)
   * [Kanim 포맷](Animations#kanim-format)
